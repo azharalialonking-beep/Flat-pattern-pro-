@@ -1,0 +1,6 @@
+{
+  "name": "Flat Pattern Pro",
+  "description": "Professional offline sheet metal fabrication, pipe development, tank engineering, and measurement calculator by AK Digital Creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
